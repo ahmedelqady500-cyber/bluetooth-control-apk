@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تحكم البلوتوث</string>
+    <string name="app_subtitle">إدارة السماعات والأجهزة والصوت</string>
+
+    <!-- Tabs -->
+    <string name="tab_devices">الأجهزة</string>
+    <string name="tab_audio">الصوت والمعادل</string>
+    <string name="tab_scan">البحث</string>
+
+    <!-- Bluetooth Status -->
+    <string name="bt_status_on">البلوتوث مفعل</string>
+    <string name="bt_status_off">البلوتوث متوقف</string>
+    <string name="bt_not_supported">هذا الجهاز لا يدعم البلوتوث</string>
+    <string name="btn_enable_bt">تفعيل</string>
+    <string name="btn_bt_settings">إعدادات النظام</string>
+    <string name="btn_grant_permissions">منح الأذونات</string>
+    <string name="permissions_required">يرجى منح أذونات البلوتوث للتحكم في الأجهزة وقراءة البطارية.</string>
+
+    <!-- Sections -->
+    <string name="connected_devices">الأجهزة المتصلة حالياً</string>
+    <string name="paired_devices">الأجهزة المقترنة</string>
+    <string name="nearby_devices">الأجهزة القريبة</string>
+    <string name="no_connected_devices">لا توجد أجهزة متصلة حالياً</string>
+    <string name="no_paired_devices">لا توجد أجهزة مقترنة</string>
+    <string name="no_nearby_devices">اضغط على "بدء البحث" لاكتشاف الأجهزة القريبة</string>
+
+    <!-- Device Actions & Info -->
+    <string name="status_connected">متصل</string>
+    <string name="status_paired">مقترن</string>
+    <string name="status_available">متاح</string>
+    <string name="battery_unknown">البطارية: غير مدعومة</string>
+    <string name="battery_level">البطارية: %d%%</string>
+    <string name="btn_connect">اتصال</string>
+    <string name="btn_disconnect">إعدادات / فصل</string>
+    <string name="btn_pair">اقتران</string>
+    <string name="btn_details">التفاصيل</string>
+    <string name="btn_read_gatt">فحص BLE</string>
+
+    <!-- Scan -->
+    <string name="btn_start_scan">بدء البحث</string>
+    <string name="btn_stop_scan">إيقاف البحث</string>
+    <string name="scanning_status">جاري البحث عن أجهزة بلوتوث...</string>
+
+    <!-- Audio & Equalizer -->
+    <string name="volume_controls">التحكم في مستوى الصوت</string>
+    <string name="media_volume">صوت الوسائط (الموسيقى)</string>
+    <string name="call_volume">صوت المكالمات</string>
+    <string name="eq_title">معادل الصوت (Equalizer)</string>
+    <string name="eq_enable">تفعيل المعادل</string>
+    <string name="eq_preset">النمط الجاهز:</string>
+    <string name="bass_boost">تعزيز الجهير (Bass Boost)</string>
+    <string name="virtualizer">الصوت المحيطي (3D)</string>
+    <string name="loudness_enhancer">تضخيم الصوت (Loudness)</string>
+    <string name="audio_routing">توجيه الصوت</string>
+    <string name="speakerphone">مكبر الصوت (Speaker)</string>
+    <string name="bt_sco">ميكروفون البلوتوث (SCO)</string>
+    <string name="sound_test">اختبار السماعات</string>
+    <string name="test_left">اختبار اليسار (L)</string>
+    <string name="test_right">اختبار اليمين (R)</string>
+    <string name="test_both">اختبار ستيريو</string>
+</resources>
